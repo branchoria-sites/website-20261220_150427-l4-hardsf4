@@ -1,0 +1,148 @@
+{
+  "generated_at_utc": "2026-12-20T14:55:45.098335Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 5,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Hard_Science_Fiction_022941_index",
+      "title": "Hard Science Fiction: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Hard_Science_Fiction_022941",
+      "title": "Where Hard Science Fiction Obeys Physics and Where It Cheats",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "quadrant"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "comparison"
+      ],
+      "titles": [
+        "Interstellar Propulsion Engineering Path",
+        "Mars Terraforming Inventory Constraints",
+        "Hard SF Engineering Constraints"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae",
+      "title": "Can Daedalus, Longshot or Starshot Reach Another Star?",
+      "infographic_count": 3,
+      "templates": [
+        "diverging_bars",
+        "list_vertical",
+        "tree_map"
+      ],
+      "roles": [
+        "data",
+        "summary",
+        "taxonomy"
+      ],
+      "titles": [
+        "Fusion vs. Laser Interstellar Trade offs",
+        "Interstellar Mission Physics and Scale",
+        "Interstellar Travel Design Bottlenecks"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56",
+      "title": "Can Humans Survive a Mars Round Trip Without Hand Waving?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Mars Mission Radiation Dose Budget",
+        "ISS Life Support vs. Mars Needs",
+        "Mars Countermeasure Feasibility Levels"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a",
+      "title": "Can Mars Ever Be Terraformed With Real Physics?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "myth_facts",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "chronology",
+        "myth_busting",
+        "summary"
+      ],
+      "titles": [
+        "Mars Atmosphere Engineering Hurdles",
+        "Mars vs Earth Atmospheric Mass",
+        "Mars Terraforming Feasibility Tiers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82",
+      "title": "Why the Rocket Equation Limits Almost Every Space Mission",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "tug_of_war",
+        "cards_grid"
+      ],
+      "roles": [
+        "process",
+        "other",
+        "summary"
+      ],
+      "titles": [
+        "Delta v Budgeting for Space Missions",
+        "Propulsion Trade offs in Spaceflight",
+        "Spacecraft Design Failure Symptoms"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

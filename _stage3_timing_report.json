@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "page_count": 5,
+  "total_page_seconds": 69.3746,
+  "average_page_seconds": 13.8749,
+  "phase_totals_seconds": {
+    "media_svg": 53.9417,
+    "monetization": 11.535,
+    "youtube": 1.6202,
+    "content_assembly": 1.0117,
+    "quality_write": 0.9711,
+    "content_cleanup_final": 0.1739,
+    "internal_links": 0.1189,
+    "content_cleanup_initial": 0.002,
+    "preparation": 0.0005
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Hard_Science_Fiction_022941",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 20.4099,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0755,
+        "content_cleanup_final": 0.056,
+        "media_svg": 12.8357,
+        "youtube": 0.5174,
+        "content_assembly": 0.2725,
+        "monetization": 6.4411,
+        "quality_write": 0.2111
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.4056,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.0092,
+        "content_cleanup_final": 0.0291,
+        "media_svg": 10.8044,
+        "youtube": 0.2018,
+        "content_assembly": 0.1862,
+        "monetization": 2.9604,
+        "quality_write": 0.2138
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.6878,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0109,
+        "content_cleanup_final": 0.0312,
+        "media_svg": 10.1228,
+        "youtube": 0.4544,
+        "content_assembly": 0.1862,
+        "monetization": 0.6934,
+        "quality_write": 0.1886
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.6108,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0087,
+        "content_cleanup_final": 0.0277,
+        "media_svg": 10.3086,
+        "youtube": 0.1326,
+        "content_assembly": 0.1777,
+        "monetization": 0.7798,
+        "quality_write": 0.1755
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.2605,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0146,
+        "content_cleanup_final": 0.0299,
+        "media_svg": 9.8702,
+        "youtube": 0.314,
+        "content_assembly": 0.1891,
+        "monetization": 0.6603,
+        "quality_write": 0.1821
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Hard_Science_Fiction_022941",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 20.4099,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0755,
+        "content_cleanup_final": 0.056,
+        "media_svg": 12.8357,
+        "youtube": 0.5174,
+        "content_assembly": 0.2725,
+        "monetization": 6.4411,
+        "quality_write": 0.2111
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.2605,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0146,
+        "content_cleanup_final": 0.0299,
+        "media_svg": 9.8702,
+        "youtube": 0.314,
+        "content_assembly": 0.1891,
+        "monetization": 0.6603,
+        "quality_write": 0.1821
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.6878,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0109,
+        "content_cleanup_final": 0.0312,
+        "media_svg": 10.1228,
+        "youtube": 0.4544,
+        "content_assembly": 0.1862,
+        "monetization": 0.6934,
+        "quality_write": 0.1886
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.6108,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0087,
+        "content_cleanup_final": 0.0277,
+        "media_svg": 10.3086,
+        "youtube": 0.1326,
+        "content_assembly": 0.1777,
+        "monetization": 0.7798,
+        "quality_write": 0.1755
+      }
+    },
+    {
+      "base_name": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 14.4056,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0007,
+        "internal_links": 0.0092,
+        "content_cleanup_final": 0.0291,
+        "media_svg": 10.8044,
+        "youtube": 0.2018,
+        "content_assembly": 0.1862,
+        "monetization": 2.9604,
+        "quality_write": 0.2138
+      }
+    }
+  ],
+  "timed_pages": 5,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": false,
+    "mode": "process",
+    "worker_count": 1,
+    "workers_raw": "auto",
+    "max_workers": 2,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 0,
+    "reused_pages": 0,
+    "rebuilt_pages": 5,
+    "error_pages": 0,
+    "page_work_wall_seconds": 69.3829,
+    "rebuilt_pages_per_minute": 4.3238,
+    "queued_rebuild_pages_per_minute": 0.0,
+    "apparent_page_work_speedup": 0.9999,
+    "youtube_cache_prepare": null,
+    "process_worker_diagnostics": {
+      "completed_pages": 0,
+      "successful_pages": 0,
+      "failed_pages": 0,
+      "worker_summary": {},
+      "slowest_worker_pages": []
+    }
+  }
+}

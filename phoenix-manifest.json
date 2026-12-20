@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "legacy-00c2c8d9a81b0a5c8b53",
+    "identity_source": "legacy_root_set",
+    "network": "unassigned",
+    "title": "Hard Science Fiction",
+    "canonical_url": "https://l4-hardsf4.branchoria.com",
+    "description": "Practical guides on Hard Science Fiction, organized for fast browsing and comparison.",
+    "primary_focus_id": "science",
+    "focus_ids": [
+      "science",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-89936a9b7dd57612dae0",
+  "previous_release_id": "",
+  "generated_at": "2026-12-20T14:55:15Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "legacy-00c2c8d9a81b0a5c8b53:page:b966b46c97d88d2cb086eeb0",
+      "logical_id": "hard-science-fiction-022941",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-hardsf4.branchoria.com/where-hard-science-fiction-obeys-physics/",
+      "title": "Where Hard Science Fiction Obeys Physics and Where It Cheats",
+      "summary": "Hard science fiction is less a setting than a contract: if a story says a fusion drive crosses interstellar space, the delta-v bill comes due; if it puts people on Mars, radiation and closed-loop life support come too.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "hard-science-fiction"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:7837da4da6a478501480e921da6723bb09efca9179c852bc47667285039f8d5c",
+      "reconciliation_fingerprint": "sha256:4ac26d48026ec87897a7c4f87ab718baf7f44b9a26e7e5692f831b78dc778e67",
+      "updated_at": "2026-12-20T14:54:18Z"
+    },
+    {
+      "id": "legacy-00c2c8d9a81b0a5c8b53:page:4ca6006c9f87315de4c0bab7",
+      "logical_id": "hard-science-fiction-022941:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://l4-hardsf4.branchoria.com/hard-science-fiction/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Hard Science Fiction, covering Interstellar Missions, Human Survival and Terraforming Mars and more.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-00c2c8d9a81b0a5c8b53:page:b966b46c97d88d2cb086eeb0"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:bf2a7aff05bbb56b18bb77d4115f4be892f0018fead25a50eea53f4e9a5e9cd4",
+      "reconciliation_fingerprint": "sha256:ad5352b33a51b1cf44eba4af3017957e8aa69b3a9837833872c0cfc9f292806f",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": "legacy-00c2c8d9a81b0a5c8b53:page:cc826125f09e34f1e0df723c",
+      "logical_id": "hard-science-fiction-022941-interstellar-mission-concepts-027bae",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-hardsf4.branchoria.com/interstellar-missions/",
+      "title": "Interstellar Missions",
+      "summary": "Interstellar concepts such as Daedalus, Longshot and Starshot show the energy, time and engineering gaps between fiction and flight.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-00c2c8d9a81b0a5c8b53:page:b966b46c97d88d2cb086eeb0"
+      },
+      "tags": [
+        "hard-science-fiction",
+        "interstellar-missions"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:f1b61bf27c8851747475b3076cd1663888211adf46181f81b42bb67893a8026f",
+      "reconciliation_fingerprint": "sha256:702e6ba510458c8f48fc47dbf00a3be444a46900bf7a48692fde79dfd5160fd1",
+      "updated_at": "2026-12-20T14:55:10Z"
+    },
+    {
+      "id": "legacy-00c2c8d9a81b0a5c8b53:page:e2f5a477f8e843e6590c02cd",
+      "logical_id": "hard-science-fiction-022941-long-mission-human-factors-74fc56",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-hardsf4.branchoria.com/human-survival/",
+      "title": "Human Survival",
+      "summary": "Long missions force hard choices about radiation, bone and muscle loss, air and water recycling, and crew time.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-00c2c8d9a81b0a5c8b53:page:b966b46c97d88d2cb086eeb0"
+      },
+      "tags": [
+        "hard-science-fiction",
+        "human-survival"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:1cc685aa4a914633cb21fc8b2cbb3e191baf62411ac63c514c9f3db81c48335d",
+      "reconciliation_fingerprint": "sha256:560add7e1f510e20a57ebb721adaee16d71df5debfedbe1ba768b777188ad446",
+      "updated_at": "2026-12-20T14:54:58Z"
+    },
+    {
+      "id": "legacy-00c2c8d9a81b0a5c8b53:page:2154d75e568ee00e9c832863",
+      "logical_id": "hard-science-fiction-022941-mars-terraforming-limits-a4d43a",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-hardsf4.branchoria.com/can-mars-ever-be-terraformed-with-real/",
+      "title": "Terraforming Mars",
+      "summary": "Mars lacks enough readily available carbon dioxide to raise its thin atmosphere to Earth-like pressure with plausible technology.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-00c2c8d9a81b0a5c8b53:page:b966b46c97d88d2cb086eeb0"
+      },
+      "tags": [
+        "hard-science-fiction",
+        "terraforming-mars"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:7ca5290f78df6eef8e4a5a8e1b9b906a71ae3f27d31c5b173a1fe0fc8ec1c6a9",
+      "reconciliation_fingerprint": "sha256:c788faf26f4116ce66e314495a469e678e3721cd165553d851a5cd881ff0066e",
+      "updated_at": "2026-12-20T14:54:46Z"
+    },
+    {
+      "id": "legacy-00c2c8d9a81b0a5c8b53:page:bf4df09e8567fc351dc41730",
+      "logical_id": "hard-science-fiction-022941-rocket-equation-delta-v-25ea82",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://l4-hardsf4.branchoria.com/delta-v-limits/",
+      "title": "Delta v Limits",
+      "summary": "The rocket equation turns every space mission into a mass-ratio problem before a writer can invent a clever engine.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "legacy-00c2c8d9a81b0a5c8b53:page:b966b46c97d88d2cb086eeb0"
+      },
+      "tags": [
+        "hard-science-fiction",
+        "delta-v-limits"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:39da2d86aad84668f8218bdb575f6f3afe36f6492a88d5208ccc8a892cff611e",
+      "reconciliation_fingerprint": "sha256:255b411cf3dbac7a924aa63b19a9be1f5cb87029f03554d2be205fbf1438d52d",
+      "updated_at": "2026-12-20T14:54:35Z"
+    }
+  ]
+}

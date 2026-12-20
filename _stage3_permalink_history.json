@@ -1,0 +1,31 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Hard_Science_Fiction_022941": {
+      "permalink": "/where-hard-science-fiction-obeys-physics/",
+      "title": "Where Hard Science Fiction Obeys Physics and Where It Cheats"
+    },
+    "Hard_Science_Fiction_022941_index": {
+      "permalink": "/hard-science-fiction/contents/",
+      "title": "Hard Science Fiction: All Topics"
+    },
+    "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae": {
+      "permalink": "/interstellar-missions/",
+      "title": "Can Daedalus, Longshot or Starshot Reach Another Star?"
+    },
+    "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56": {
+      "permalink": "/human-survival/",
+      "title": "Can Humans Survive a Mars Round Trip Without Hand Waving?"
+    },
+    "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a": {
+      "permalink": "/can-mars-ever-be-terraformed-with-real/",
+      "title": "Can Mars Ever Be Terraformed With Real Physics?"
+    },
+    "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82": {
+      "permalink": "/delta-v-limits/",
+      "title": "Why the Rocket Equation Limits Almost Every Space Mission"
+    }
+  },
+  "records": []
+}

@@ -1,0 +1,888 @@
+{
+  "schema_version": 1,
+  "links_scanned": 122,
+  "unreadable_destination_total": 15,
+  "links": [
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://sf-encyclopedia.com/entry/hard\\_sf",
+      "target": "https://sf-encyclopedia.com/entry/hard_sf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/delta-v/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/delta-v/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.energy.gov/ne/articles/nuclear-thermal-propulsion-could-help-power-future-missions-mars",
+      "target": "https://www.energy.gov/ne/articles/nuclear-thermal-propulsion-could-help-power-future-missions-mars",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.gutenberg.org/ebooks/83",
+      "target": "https://www.gutenberg.org/ebooks/83",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.esa.int/Applications/Telecommunications\\_Integrated\\_Applications/Satellite\\_communication",
+      "target": "https://www.esa.int/Applications/Telecommunications_Integrated_Applications/Satellite_communication",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://sf-encyclopedia.com/entry/ringworld",
+      "target": "https://sf-encyclopedia.com/entry/ringworld",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://doi.org/10.1038/s41550-018-0529-6",
+      "target": "https://doi.org/10.1038/s41550-018-0529-6",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://sf-encyclopedia.com/entry/egan\\_greg",
+      "target": "https://sf-encyclopedia.com/entry/egan_greg",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://science.nasa.gov/mars/facts/",
+      "target": "https://science.nasa.gov/mars/facts/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://science.nasa.gov/mars/mars-weather/",
+      "target": "https://science.nasa.gov/mars/mars-weather/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://bis-space.com/projects/project-daedalus/",
+      "target": "https://bis-space.com/projects/project-daedalus/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://ntrs.nasa.gov/citations/19910003014",
+      "target": "https://ntrs.nasa.gov/citations/19910003014",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.astronautix.com/o/orion.html",
+      "target": "https://www.astronautix.com/o/orion.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.astronautix.com/m/medusa.html",
+      "target": "https://www.astronautix.com/m/medusa.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://home.cern/science/physics/antimatter",
+      "target": "https://home.cern/science/physics/antimatter",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://breakthroughinitiatives.org/initiative/3",
+      "target": "https://breakthroughinitiatives.org/initiative/3",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://arxiv.org/abs/1604.01356",
+      "target": "https://arxiv.org/abs/1604.01356",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.jaxa.jp/projects/sat/ikaros/index\\_e.html",
+      "target": "https://www.jaxa.jp/projects/sat/ikaros/index_e.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.planetary.org/sci-tech/lightsail",
+      "target": "https://www.planetary.org/sci-tech/lightsail",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://science.nasa.gov/universe/einstein-relativity/",
+      "target": "https://science.nasa.gov/universe/einstein-relativity/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.nist.gov/pml/special-publication-811",
+      "target": "https://www.nist.gov/pml/special-publication-811",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.nasa.gov/missions/station/iss-research/nasas-water-recovery-system-achieves-98-percent-efficiency/",
+      "target": "https://www.nasa.gov/missions/station/iss-research/nasas-water-recovery-system-achieves-98-percent-efficiency/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.esa.int/Enabling\\_Support/Space\\_Engineering\\_Technology/Melissa",
+      "target": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Melissa",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://science.nasa.gov/mars/radiation/",
+      "target": "https://science.nasa.gov/mars/radiation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.nasa.gov/hrp/5-hazards-of-human-spaceflight/",
+      "target": "https://www.nasa.gov/hrp/5-hazards-of-human-spaceflight/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www.esa.int/Enabling\\_Support/Space\\_Engineering\\_Technology/Hibernation",
+      "target": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Hibernation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://ntrs.nasa.gov/citations/19770014407",
+      "target": "https://ntrs.nasa.gov/citations/19770014407",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+      "target": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://doi.org/10.1126/science.131.3409.1667",
+      "target": "https://doi.org/10.1126/science.131.3409.1667",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://sma.nasa.gov/sma-disciplines/planetary-protection",
+      "target": "https://sma.nasa.gov/sma-disciplines/planetary-protection",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/heat-transfer/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/heat-transfer/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://bis-space.com/projects/project-daedalus/",
+      "target": "https://bis-space.com/projects/project-daedalus/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://ntrs.nasa.gov/citations/19910003014",
+      "target": "https://ntrs.nasa.gov/citations/19910003014",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://breakthroughinitiatives.org/initiative/3",
+      "target": "https://breakthroughinitiatives.org/initiative/3",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://arxiv.org/abs/1604.01356",
+      "target": "https://arxiv.org/abs/1604.01356",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://science.nasa.gov/universe/einstein-relativity/",
+      "target": "https://science.nasa.gov/universe/einstein-relativity/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://science.nasa.gov/universe/what-is-a-light-year/",
+      "target": "https://science.nasa.gov/universe/what-is-a-light-year/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/",
+      "target": "https://science.nasa.gov/exoplanet-catalog/proxima-centauri-b/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition",
+      "target": "https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.iter.org/sci/whatisfusion",
+      "target": "https://www.iter.org/sci/whatisfusion",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.jaxa.jp/projects/sat/ikaros/index\\_e.html",
+      "target": "https://www.jaxa.jp/projects/sat/ikaros/index_e.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.planetary.org/sci-tech/lightsail",
+      "target": "https://www.planetary.org/sci-tech/lightsail",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.nasa.gov/mission/acs3/",
+      "target": "https://www.nasa.gov/mission/acs3/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/deep-space-network/",
+      "target": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/deep-space-network/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://science.nasa.gov/mission/voyager/",
+      "target": "https://science.nasa.gov/mission/voyager/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://science.nasa.gov/universe/cosmic-dust/",
+      "target": "https://science.nasa.gov/universe/cosmic-dust/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://science.nasa.gov/universe/interstellar-medium/",
+      "target": "https://science.nasa.gov/universe/interstellar-medium/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ion-propulsion/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ion-propulsion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.nasa.gov/centers-and-facilities/marshall/nuclear-thermal-propulsion/",
+      "target": "https://www.nasa.gov/centers-and-facilities/marshall/nuclear-thermal-propulsion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.energy.gov/ne/articles/nuclear-thermal-propulsion-could-help-power-future-missions-mars",
+      "target": "https://www.energy.gov/ne/articles/nuclear-thermal-propulsion-could-help-power-future-missions-mars",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "anchor": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/",
+      "target": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://science.nasa.gov/mars/radiation/",
+      "target": "https://science.nasa.gov/mars/radiation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.science.org/doi/10.1126/science.1244797",
+      "target": "https://www.science.org/doi/10.1126/science.1244797",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://science.nasa.gov/mission/msl-curiosity/instruments/radiation-assessment-detector-rad/",
+      "target": "https://science.nasa.gov/mission/msl-curiosity/instruments/radiation-assessment-detector-rad/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/space-radiation/",
+      "target": "https://www.nasa.gov/hrp/space-radiation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://nap.nationalacademies.org/catalog/26183/space-radiation-and-astronaut-health-managing-and-communicating-risk",
+      "target": "https://nap.nationalacademies.org/catalog/26183/space-radiation-and-astronaut-health-managing-and-communicating-risk",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://helios.gsfc.nasa.gov/gcr.html",
+      "target": "https://helios.gsfc.nasa.gov/gcr.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/space-radiation-shielding/",
+      "target": "https://www.nasa.gov/hrp/space-radiation-shielding/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/bone-and-mineral/",
+      "target": "https://www.nasa.gov/hrp/bone-and-mineral/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/muscle-atrophy/",
+      "target": "https://www.nasa.gov/hrp/muscle-atrophy/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/exercise/",
+      "target": "https://www.nasa.gov/hrp/exercise/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/artificial-gravity/",
+      "target": "https://www.nasa.gov/hrp/artificial-gravity/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.esa.int/Enabling\\_Support/Space\\_Engineering\\_Technology/Hibernation",
+      "target": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Hibernation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/international-space-station/environmental-control-and-life-support-system/",
+      "target": "https://www.nasa.gov/international-space-station/environmental-control-and-life-support-system/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/international-space-station/water-recovery-system/",
+      "target": "https://www.nasa.gov/international-space-station/water-recovery-system/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/humans-in-space/space-food-systems/",
+      "target": "https://www.nasa.gov/humans-in-space/space-food-systems/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/mission/veggie/",
+      "target": "https://www.nasa.gov/mission/veggie/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.esa.int/Enabling\\_Support/Space\\_Engineering\\_Technology/MELiSSA",
+      "target": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/MELiSSA",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/ames/celss/",
+      "target": "https://www.nasa.gov/ames/celss/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://biosphere2.org/about/history",
+      "target": "https://biosphere2.org/about/history",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.smithsonianmag.com/innovation/biosphere-2-failed-what-can-we-learn-180968340/",
+      "target": "https://www.smithsonianmag.com/innovation/biosphere-2-failed-what-can-we-learn-180968340/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.nasa.gov/hrp/space-radiation-risks/",
+      "target": "https://www.nasa.gov/hrp/space-radiation-risks/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "anchor": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/aurora/9780316375103/",
+      "target": "https://www.hachettebookgroup.com/titles/kim-stanley-robinson/aurora/9780316375103/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "target": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/mars/atmosphere/",
+      "target": "https://science.nasa.gov/mars/atmosphere/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://doi.org/10.1038/s41550-018-0529-6",
+      "target": "https://doi.org/10.1038/s41550-018-0529-6",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/mission/maven/",
+      "target": "https://science.nasa.gov/mission/maven/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/planetary-protection/",
+      "target": "https://science.nasa.gov/planetary-protection/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.engineeringtoolbox.com/co2-carbon-dioxide-properties-d\\_2011.html",
+      "target": "https://www.engineeringtoolbox.com/co2-carbon-dioxide-properties-d_2011.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.iea.org/reports/world-energy-outlook-2024",
+      "target": "https://www.iea.org/reports/world-energy-outlook-2024",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+      "target": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://doi.org/10.1038/352489a0",
+      "target": "https://doi.org/10.1038/352489a0",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/mars/polar-caps/",
+      "target": "https://science.nasa.gov/mars/polar-caps/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.esa.int/Science\\_Exploration/Space\\_Science/Mars\\_Express/Mars\\_Express\\_reveals\\_south\\_polar\\_layered\\_deposits",
+      "target": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_reveals_south_polar_layered_deposits",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://doi.org/10.1016/0094-5765(93)90027-8",
+      "target": "https://doi.org/10.1016/0094-5765(93)90027-8",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.planetary.org/articles/terraforming-mars",
+      "target": "https://www.planetary.org/articles/terraforming-mars",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://cosparhq.cnes.fr/assets/uploads/2021/07/PPPolicy\\_2021.pdf",
+      "target": "https://cosparhq.cnes.fr/assets/uploads/2021/07/PPPolicy_2021.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/planetary-protection/special-regions/",
+      "target": "https://science.nasa.gov/planetary-protection/special-regions/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/mars/mars-climate/",
+      "target": "https://science.nasa.gov/mars/mars-climate/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.britannica.com/science/terraforming",
+      "target": "https://www.britannica.com/science/terraforming",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.penguinrandomhouse.com/books/166319/red-mars-by-kim-stanley-robinson/",
+      "target": "https://www.penguinrandomhouse.com/books/166319/red-mars-by-kim-stanley-robinson/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://www.nasa.gov/news-release/nasa-s-maven-mars-atmosphere-and-volatile-evolution/",
+      "target": "https://www.nasa.gov/news-release/nasa-s-maven-mars-atmosphere-and-volatile-evolution/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/mars/geology/",
+      "target": "https://science.nasa.gov/mars/geology/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "target": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "anchor": "https://science.nasa.gov/mars/facts/",
+      "target": "https://science.nasa.gov/mars/facts/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/delta-v/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/delta-v/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/staging/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/staging/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/practical-rocketry/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/practical-rocketry/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/orbital-velocity/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/orbital-velocity/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-ratios/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-ratios/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ion-propulsion/",
+      "target": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ion-propulsion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/",
+      "target": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www.energy.gov/ne/articles/nuclear-thermal-propulsion-could-help-power-future-missions-mars",
+      "target": "https://www.energy.gov/ne/articles/nuclear-thermal-propulsion-could-help-power-future-missions-mars",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www.nasa.gov/centers-and-facilities/marshall/nuclear-thermal-propulsion/",
+      "target": "https://www.nasa.gov/centers-and-facilities/marshall/nuclear-thermal-propulsion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://ntrs.nasa.gov/citations/19710027440",
+      "target": "https://ntrs.nasa.gov/citations/19710027440",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://science.nasa.gov/mars/facts/",
+      "target": "https://science.nasa.gov/mars/facts/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://science.nasa.gov/mars/mars-close-approach/",
+      "target": "https://science.nasa.gov/mars/mars-close-approach/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://ntrs.nasa.gov/citations/20090000155",
+      "target": "https://ntrs.nasa.gov/citations/20090000155",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/technology/aerobraking/",
+      "target": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/technology/aerobraking/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www.nasa.gov/mission\\_pages/tdm/cryo/index.html",
+      "target": "https://www.nasa.gov/mission_pages/tdm/cryo/index.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www.nasa.gov/centers-and-facilities/glenn/solar-electric-propulsion/",
+      "target": "https://www.nasa.gov/centers-and-facilities/glenn/solar-electric-propulsion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www.esa.int/Education/3.\\_The\\_rocket\\_equation",
+      "target": "https://www.esa.int/Education/3._The_rocket_equation",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "target": "https://science.nasa.gov/learn/basics-of-space-flight/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://www.nasa.gov/mission/apollo-11/",
+      "target": "https://www.nasa.gov/mission/apollo-11/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "anchor": "https://bis-space.com/projects/project-daedalus/",
+      "target": "https://bis-space.com/projects/project-daedalus/",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {
+    "https://www.esa.int/enabling\\_support/space\\_engineering\\_technology/melissa": [
+      "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/MELiSSA",
+      "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Melissa"
+    ]
+  },
+  "overoptimized_anchor_total": 1,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "legacy-00c2c8d9a81b0a5c8b53",
+  "pages_read": 6,
+  "status": "measured"
+}

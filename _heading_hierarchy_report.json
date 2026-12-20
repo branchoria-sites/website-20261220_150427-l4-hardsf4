@@ -1,0 +1,597 @@
+{
+  "site_id": "legacy-00c2c8d9a81b0a5c8b53",
+  "status": "measured",
+  "pages_read": 6,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Hard_Science_Fiction_022941.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Where Hard Science Fiction Obeys Physics and Where It Cheats",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The physics test: delta-v, the rocket equation and why chemical rockets are not enough",
+            "position": 686,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 3828,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 3973,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Classic hard SF: what Verne, Clarke, Niven, Robinson, Egan and Weir got right",
+            "position": 10942,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Interstellar travel: fusion pulse, laser sails and the energy wall",
+            "position": 19937,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Daedalus and Longshot",
+            "position": 20013,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Orion, Medusa and antimatter",
+            "position": 22099,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Laser sails and Starshot",
+            "position": 24634,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "The energy and time bill",
+            "position": 28021,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Human factors: closed loops, radiation and the body",
+            "position": 32742,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Orbital habitats and megastructures: O'Neill cylinders and Dyson swarms",
+            "position": 40471,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Terraforming Mars : inventory, pressure and planetary protection",
+            "position": 44573,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where hard SF bends: the one-big-lie contract and thermal reality",
+            "position": 49184,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What is demonstrated, plausible and speculative",
+            "position": 55122,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The hard-SF test: five questions",
+            "position": 72211,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 72869,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 17,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_Science_Fiction_022941_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Hard Science Fiction: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Hard Science Fiction",
+            "position": 42,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_Science_Fiction_022941_interstellar_mission_concepts_027bae.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Daedalus, Longshot or Starshot Reach Another Star?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 285,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 430,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1941,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the three concepts actually propose",
+            "position": 5751,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fusion pulse: powerful on paper, still missing ignition and fuel",
+            "position": 13023,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Starshot: moving the power source to Earth",
+            "position": 18799,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The energy, time and stopping bill",
+            "position": 27990,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the concepts reveal for hard science fiction",
+            "position": 39305,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 46723,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Voyager 1 Space Exploration Poster 3 Wall Art Poster Print Home Decor Gift Idea",
+            "position": 52540,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Space Exploration Wall Art Poster Print Home Decor Gift Idea",
+            "position": 57941,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Astronaut Flowers Print, Modern Surreal Space-Themed Wall Art, Sci-Fi",
+            "position": 63301,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Personalised Space Prints Set of 3 – Astronaut & Rocket Wall Art – Custom Name A",
+            "position": 68667,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 72844,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_Science_Fiction_022941_long_mission_human_factors_74fc56.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Humans Survive a Mars Round Trip Without Hand Waving?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 434,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 579,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2101,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Radiation on a Mars round trip: a dose budget of about one sievert",
+            "position": 8448,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Closed-loop life support: the ISS closes water, not the pantry",
+            "position": 18266,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Bone loss, exercise and hibernation: partial fixes and real limits",
+            "position": 29475,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a hard-SF mission can honestly assume",
+            "position": 36507,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 48685,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Space Exploration Solar System Educational Childs Bedroon Wall Art Poster Print",
+            "position": 54094,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Astronaut Flowers Print, Modern Surreal Space-Themed Wall Art, Sci-Fi",
+            "position": 58677,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Astronauts Snapshot Moon Surface Huge Wall Art Poster Print - 5 FEET WIDE !",
+            "position": 64035,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Personalised Space Prints Set of 3 – Astronaut & Rocket Wall Art – Custom Name A",
+            "position": 69385,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 73556,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 14,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_Science_Fiction_022941_mars_terraforming_limits_a4d43a.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Mars Ever Be Terraformed With Real Physics?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 424,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 569,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2074,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Pressure first: a one-bar Mars needs an Earth-sized atmosphere",
+            "position": 5689,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The CO₂ ceiling: about 15 millibars, not one bar",
+            "position": 11441,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The energy bill behind the inventory",
+            "position": 24234,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Planetary protection and the import option",
+            "position": 29970,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a hard-SF terraforming story must concede",
+            "position": 40795,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 52766,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Astronauts Snapshot Moon Surface Huge Wall Art Poster Print - 5 FEET WIDE !",
+            "position": 58563,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Space Exploration Solar System Educational Childs Bedroon Wall Art Poster Print",
+            "position": 63523,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Personalised Space Prints Set of 3 – Astronaut & Rocket Wall Art – Custom Name A",
+            "position": 68138,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Voyager 1 Space Exploration Poster 3 Wall Art Poster Print Home Decor Gift Idea",
+            "position": 73535,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 77756,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_Science_Fiction_022941_rocket_equation_delta_v_25ea82.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why the Rocket Equation Limits Almost Every Space Mission",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 447,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 592,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2114,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The equation in one worked LEO mission",
+            "position": 6266,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Delta-v budgets: add every leg, then add losses",
+            "position": 16505,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Nuclear thermal, electric thrust and staging: what actually changes",
+            "position": 24811,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What hard SF gets wrong about propulsion",
+            "position": 34765,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Troubleshooting a fictional spacecraft budget",
+            "position": 45178,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 54052,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Space Exploration Solar System Educational Childs Bedroon Wall Art Poster Print",
+            "position": 59465,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Astronauts Snapshot Moon Surface Huge Wall Art Poster Print - 5 FEET WIDE !",
+            "position": 64084,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Space Exploration Wall Art Poster Print Home Decor Gift Idea",
+            "position": 69402,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Astronaut Flowers Print, Modern Surreal Space-Themed Wall Art, Sci-Fi",
+            "position": 74762,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 78916,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}
